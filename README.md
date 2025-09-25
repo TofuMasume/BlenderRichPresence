@@ -1,0 +1,2 @@
+# BlenderRichPresence
+BlenderのアクティビティをDiscordに表示するアドオン
